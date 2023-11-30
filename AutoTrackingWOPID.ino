@@ -1,3 +1,4 @@
+//Micah Millers Code 
 int vert = 6;
 int hori = 5;
 int reset = 7;
